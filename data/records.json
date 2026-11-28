@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "id": "application-1",
+      "case": "case-42",
+      "store": "meridian",
+      "revision": 1,
+      "ownerEvidence": "desk-proofs-101"
+    },
+    {
+      "id": "application-2",
+      "case": "case-42",
+      "store": "meridian",
+      "revision": 2,
+      "ownerEvidence": "desk-proofs-102"
+    },
+    {
+      "id": "accept-41",
+      "case": "case-41",
+      "store": "meridian",
+      "revision": 1,
+      "appliedAt": "2030-04-18T11:11:00Z"
+    }
+  ]
+}

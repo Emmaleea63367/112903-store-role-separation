@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "id": "shift-a",
+      "person": "staff-15",
+      "roles": [
+        "edit"
+      ],
+      "starts": "2030-04-18T08:00:00Z",
+      "ends": "2030-04-18T12:00:00Z"
+    },
+    {
+      "id": "shift-b",
+      "person": "staff-36",
+      "roles": [
+        "review"
+      ],
+      "starts": "2030-04-18T08:30:00Z",
+      "ends": "2030-04-18T13:00:00Z"
+    },
+    {
+      "id": "shift-c",
+      "person": "staff-15",
+      "roles": [
+        "review"
+      ],
+      "starts": "2030-04-18T11:00:00Z",
+      "ends": "2030-04-18T14:00:00Z"
+    },
+    {
+      "id": "correction-b",
+      "corrects": "shift-b",
+      "invalidFrom": "2030-04-18T11:15:00Z",
+      "reportedAt": "2030-04-18T13:20:00Z"
+    }
+  ]
+}

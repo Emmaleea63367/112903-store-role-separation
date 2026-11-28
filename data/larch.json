@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "id": "shift-x",
+      "person": "staff-15",
+      "roles": [
+        "review"
+      ],
+      "starts": "2030-04-18T08:00:00Z",
+      "ends": "2030-04-18T16:00:00Z"
+    },
+    {
+      "id": "shift-y",
+      "person": "staff-44",
+      "roles": [
+        "edit",
+        "review"
+      ],
+      "starts": "2030-04-18T08:00:00Z",
+      "ends": "2030-04-18T16:00:00Z"
+    },
+    {
+      "id": "loan-y",
+      "person": "staff-44",
+      "destination": "meridian",
+      "roles": [
+        "review"
+      ],
+      "starts": "2030-04-18T12:15:00Z",
+      "ends": "2030-04-18T13:30:00Z"
+    }
+  ]
+}

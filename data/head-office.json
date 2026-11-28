@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "id": "meridian-01",
+      "person": "staff-15",
+      "login": "meridian.1"
+    },
+    {
+      "id": "larch-02",
+      "person": "staff-15",
+      "login": "larch.2"
+    },
+    {
+      "id": "meridian-02",
+      "person": "staff-36",
+      "login": "meridian.2"
+    },
+    {
+      "id": "larch-07",
+      "person": "staff-44",
+      "login": "larch.7"
+    },
+    {
+      "id": "reserve-1",
+      "case": "case-42",
+      "person": "staff-44",
+      "store": "meridian",
+      "authorization": "review",
+      "until": "2030-04-18T17:00:00Z"
+    }
+  ]
+}
